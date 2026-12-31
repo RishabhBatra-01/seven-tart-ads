@@ -75,11 +75,13 @@ node build.mjs
 
 ## Deploy
 
+Every push to `main` updates the live site automatically through Vercel. Other branches get their own preview link.
+
+To deploy by hand instead:
+
 ```bash
 npx vercel deploy --prod
 ```
-
-Pushing to GitHub doesn't update the live site by itself.
 
 ## Credits and use
 
